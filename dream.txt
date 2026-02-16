@@ -1,0 +1,1 @@
+print ("I want to be a professional developer, and bulid my own company")
